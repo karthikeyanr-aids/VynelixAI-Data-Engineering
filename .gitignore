@@ -1,0 +1,30 @@
+
+# Python
+__pycache__/
+*.pyc
+venv/
+.venv/
+
+# Environment and secrets
+.env
+.env.*
+!.env.example
+
+# Runtime files
+output/
+*.jsonl
+producer_checkpoint.json
+producer_result.json
+
+# Dataset
+data/*.csv
+
+# Database backups
+*_backup.sql
+
+# Logs
+*.log
+
+# IDE
+.vscode/
+.idea/
