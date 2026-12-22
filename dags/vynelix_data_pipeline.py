@@ -1,4 +1,3 @@
-
 import json
 import os
 import subprocess
@@ -15,7 +14,7 @@ OUTPUT_DIR = PROJECT_DIR / "output"
 PRODUCER_RESULT = OUTPUT_DIR / "producer_result.json"
 SOURCE_FILE = PROJECT_DIR / "data" / "vynelix_dummy_operational_dataset_100k.csv"
 PYTHON = "python"
-KAFKA_CONSUMER_GROUP = "vynelix-es-consumer-v2"
+KAFKA_CONSUMER_GROUP = "vynelix-es-consumer-v3"
 
 PIPELINE_ENV = os.environ.copy()
 PIPELINE_ENV.update({
